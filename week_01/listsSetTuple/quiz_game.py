@@ -39,4 +39,15 @@ for question in questions:
 print("-------------------------------")
 print("          RESULTS              ")
 print("--------------------------------")
-print(f"{score} / {len(questions)}")
+print("answers: ", end=" ")
+for answer in answers:
+    print(answer, end=" ")
+print()
+
+print("guesses: ", end=" ")
+for guess in guesses:
+    print(guess, end=" ")
+print()
+
+score = int(score / len(questions) * 100)
+print(f"Your final score is: {score}%")
