@@ -5,7 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="513b56a6-add9-4a49-aaa2-acf503ec15de" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/week_01/listsSetTuple/grocery_store.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/week_01/listsSetTuple/bundles_purchase.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/week_01/listsSetTuple/cinema_ticket_booking.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -25,61 +26,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000000010291397" />
-      <entry key="S2" value="1.0095069349567234" />
-      <entry key="S5" value="1.235531890362015" />
-      <entry key="S10" value="1.6985123132343953" />
-      <entry key="S30" value="2.6833452648418996" />
-      <entry key="S60" value="3.732292499227979" />
-      <entry key="M2" value="5.735441456222588" />
-      <entry key="M5" value="10.111492383348592" />
-      <entry key="M10" value="15.431242297259773" />
-      <entry key="M15" value="21.009547643768396" />
-      <entry key="M30" value="42.495197250672824" />
-      <entry key="H1" value="87.6767540841626" />
-      <entry key="H2" value="183.8447639138239" />
-      <entry key="H4" value="404.21124722535995" />
-      <entry key="D1" value="1459.718106396385" />
-      <entry key="W1" value="1976.6224913457543" />
+      <entry key="MS100" value="1.0000000000000013" />
+      <entry key="MS500" value="1.0010677326732" />
+      <entry key="S2" value="1.2497178721532203" />
+      <entry key="S5" value="1.8485132180701065" />
+      <entry key="S10" value="2.30699177916064" />
+      <entry key="S30" value="3.265507370755865" />
+      <entry key="S60" value="4.86005950954468" />
+      <entry key="M2" value="8.38459879792587" />
+      <entry key="M5" value="20.48190504653377" />
+      <entry key="M10" value="34.957685856641476" />
+      <entry key="M15" value="46.69184004502363" />
+      <entry key="M30" value="79.95556493328336" />
+      <entry key="H1" value="138.93967428313655" />
+      <entry key="H2" value="244.9153461330871" />
+      <entry key="H4" value="466.42058384938906" />
+      <entry key="D1" value="1562.8942623478576" />
+      <entry key="W1" value="2123.2146847756385" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="3.652924384870846E-41" />
-      <entry key="MS500" value="8.175760057932466E-9" />
-      <entry key="S2" value="0.00957162235168599" />
-      <entry key="S5" value="0.17699385630181516" />
-      <entry key="S10" value="0.5672582481439982" />
-      <entry key="S30" value="1.5729870781782354" />
-      <entry key="S60" value="2.227649286548274" />
-      <entry key="M2" value="2.8280325750054045" />
-      <entry key="M5" value="3.5393820448671467" />
-      <entry key="M10" value="4.204181776072186" />
-      <entry key="M15" value="4.75832303574185" />
-      <entry key="M30" value="6.634050676307276" />
-      <entry key="H1" value="10.645837605782352" />
-      <entry key="H2" value="17.804604373773202" />
-      <entry key="H4" value="31.245135198287635" />
-      <entry key="D1" value="83.95287009504193" />
-      <entry key="W1" value="107.26377963646335" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="5.008069645568293E-84" />
+      <entry key="S5" value="5.632583116162382E-34" />
+      <entry key="S10" value="3.116677704999513E-17" />
+      <entry key="S30" value="4.920897534503077E-6" />
+      <entry key="S60" value="0.003263755602199723" />
+      <entry key="M2" value="0.09092326457154669" />
+      <entry key="M5" value="0.7458853426816406" />
+      <entry key="M10" value="1.7887100003892729" />
+      <entry key="M15" value="2.8100163467406603" />
+      <entry key="M30" value="5.8524636207252865" />
+      <entry key="H1" value="11.181032441362998" />
+      <entry key="H2" value="19.73308481717178" />
+      <entry key="H4" value="34.2502028610011" />
+      <entry key="D1" value="90.85689750172784" />
+      <entry key="W1" value="116.697515157418" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.7453261565513903E-7" />
-      <entry key="MS500" value="0.044501569696696226" />
-      <entry key="S2" value="0.47139469246514454" />
-      <entry key="S5" value="1.0777388232307967" />
-      <entry key="S10" value="2.0141154870885396" />
-      <entry key="S30" value="4.108946855466439" />
-      <entry key="S60" value="5.859310900690855" />
-      <entry key="M2" value="8.488613464515764" />
-      <entry key="M5" value="13.595605191324413" />
-      <entry key="M10" value="19.59221854924995" />
-      <entry key="M15" value="25.73109417811991" />
-      <entry key="M30" value="49.09898440056874" />
-      <entry key="H1" value="98.29575867583638" />
-      <entry key="H2" value="201.62631927000498" />
-      <entry key="H4" value="435.4373809261242" />
-      <entry key="D1" value="1543.663860429369" />
-      <entry key="W1" value="2083.8850236606563" />
+      <entry key="MS100" value="0.939522749214013" />
+      <entry key="MS500" value="0.9886364471023248" />
+      <entry key="S2" value="1.2025141938099468" />
+      <entry key="S5" value="1.7349141537217645" />
+      <entry key="S10" value="2.2013886497471686" />
+      <entry key="S30" value="3.1955180805056775" />
+      <entry key="S60" value="4.7886012956171475" />
+      <entry key="M2" value="8.394970213501624" />
+      <entry key="M5" value="21.147206345654308" />
+      <entry key="M10" value="36.67950889547922" />
+      <entry key="M15" value="49.44384483666214" />
+      <entry key="M30" value="85.7618919329241" />
+      <entry key="H1" value="150.08318682336815" />
+      <entry key="H2" value="264.6182685127354" />
+      <entry key="H4" value="500.647249347364" />
+      <entry key="D1" value="1653.7428314582694" />
+      <entry key="W1" value="2239.910747832752" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -94,7 +95,9 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.bundles_purchase.executor": "Run",
     "Python.calculator.executor": "Run",
+    "Python.cinema_ticket_booking.executor": "Run",
     "Python.count_down.executor": "Run",
     "Python.count_vowel.executor": "Run",
     "Python.even_number.executor": "Run",
@@ -154,7 +157,7 @@
       <option name="presentableId" value="Default" />
       <updated>1798523574366</updated>
       <workItem from="1798523575365" duration="29550000" />
-      <workItem from="1798609995211" duration="24082000" />
+      <workItem from="1798609995211" duration="28466000" />
     </task>
     <servers />
   </component>
@@ -175,12 +178,14 @@
     <SUITE FILE_PATH="coverage/AI_Agent_Development$count_vowel.coverage" NAME="count_vowel Coverage Results" MODIFIED="1798563603433" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_01/exercise_01" />
     <SUITE FILE_PATH="coverage/AI_Agent_Development$letter_counter.coverage" NAME="letter_counter Coverage Results" MODIFIED="1798554326994" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_01/loops" />
     <SUITE FILE_PATH="coverage/AI_Agent_Development$menu_program.coverage" NAME="menu_program Coverage Results" MODIFIED="1798634981744" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_01/listsSetTuple" />
-    <SUITE FILE_PATH="coverage/AI_Agent_Development$grocery_store.coverage" NAME="grocery_store Coverage Results" MODIFIED="1798644584475" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_01/listsSetTuple" />
+    <SUITE FILE_PATH="coverage/AI_Agent_Development$grocery_store.coverage" NAME="grocery_store Coverage Results" MODIFIED="1798646733084" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_01/listsSetTuple" />
     <SUITE FILE_PATH="coverage/AI_Agent_Development$password_guesser.coverage" NAME="password_guesser Coverage Results" MODIFIED="1798547175604" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_01/loops" />
     <SUITE FILE_PATH="coverage/AI_Agent_Development$even_number.coverage" NAME="even_number Coverage Results" MODIFIED="1798548433994" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_01/loops" />
     <SUITE FILE_PATH="coverage/AI_Agent_Development$shopping_cart.coverage" NAME="shopping_cart Coverage Results" MODIFIED="1798616926085" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_01/listsSetTuple" />
     <SUITE FILE_PATH="coverage/AI_Agent_Development$quiz_game.coverage" NAME="quiz_game Coverage Results" MODIFIED="1798631010479" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_01/listsSetTuple" />
     <SUITE FILE_PATH="coverage/AI_Agent_Development$fruits.coverage" NAME="fruits Coverage Results" MODIFIED="1798557286116" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_01/listsSetTuple" />
+    <SUITE FILE_PATH="coverage/AI_Agent_Development$bundles_purchase.coverage" NAME="bundles_purchase Coverage Results" MODIFIED="1798648952890" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_01/listsSetTuple" />
+    <SUITE FILE_PATH="coverage/AI_Agent_Development$cinema_ticket_booking.coverage" NAME="cinema_ticket_booking Coverage Results" MODIFIED="1798647188143" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_01/listsSetTuple" />
     <SUITE FILE_PATH="coverage/AI_Agent_Development$restaurant_order.coverage" NAME="restaurant_order Coverage Results" MODIFIED="1798640454147" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_01/listsSetTuple" />
     <SUITE FILE_PATH="coverage/AI_Agent_Development$main.coverage" NAME="main Coverage Results" MODIFIED="1798523951570" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/AI_Agent_Development$variables.coverage" NAME="variables Coverage Results" MODIFIED="1798528004774" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_01" />
