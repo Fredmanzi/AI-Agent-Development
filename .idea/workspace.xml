@@ -5,7 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="513b56a6-add9-4a49-aaa2-acf503ec15de" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/week_01/exercise_01/multi.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/week_01/exercise_01/password.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -25,61 +25,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000001674231" />
-      <entry key="MS500" value="1.0474500909268587" />
-      <entry key="S2" value="1.8296560977177037" />
-      <entry key="S5" value="2.743561043073533" />
-      <entry key="S10" value="3.2760067745008254" />
-      <entry key="S30" value="3.7356299938126667" />
-      <entry key="S60" value="4.040224853083266" />
-      <entry key="M2" value="6.691074138419362" />
-      <entry key="M5" value="26.179656399599516" />
-      <entry key="M10" value="56.30634699383936" />
-      <entry key="M15" value="78.08851730644913" />
-      <entry key="M30" value="123.80272059807545" />
-      <entry key="H1" value="194.36488976711868" />
-      <entry key="H2" value="314.4052191987839" />
-      <entry key="H4" value="542.9783300734089" />
-      <entry key="D1" value="1705.1032784028696" />
-      <entry key="W1" value="2334.403164812107" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.000000000000004" />
+      <entry key="S2" value="1.0002935443938479" />
+      <entry key="S5" value="1.0541722925517047" />
+      <entry key="S10" value="1.32681180458527" />
+      <entry key="S30" value="2.5807291834008916" />
+      <entry key="S60" value="4.599064719856974" />
+      <entry key="M2" value="7.9658566190565026" />
+      <entry key="M5" value="14.880152812727683" />
+      <entry key="M10" value="26.42383745775054" />
+      <entry key="M15" value="43.328194323971346" />
+      <entry key="M30" value="100.62219090979698" />
+      <entry key="H1" value="195.937321133776" />
+      <entry key="H2" value="340.02724225442597" />
+      <entry key="H4" value="584.8835036024029" />
+      <entry key="D1" value="1787.6876270974726" />
+      <entry key="W1" value="2449.53222981213" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="8.62990513283439E-176" />
-      <entry key="S2" value="1.7139632486403949E-44" />
-      <entry key="S5" value="3.1160226235530486E-18" />
-      <entry key="S10" value="1.7652259412303743E-9" />
-      <entry key="S30" value="0.0012087798375543053" />
-      <entry key="S60" value="0.035237457702660034" />
-      <entry key="M2" value="0.20842321009449896" />
-      <entry key="M5" value="0.8106209177421474" />
-      <entry key="M10" value="1.8274766964530422" />
-      <entry key="M15" value="2.7335276112658775" />
-      <entry key="M30" value="4.952398678240613" />
-      <entry key="H1" value="9.262183147910246" />
-      <entry key="H2" value="17.756783158931178" />
-      <entry key="H4" value="32.96085127103002" />
-      <entry key="D1" value="94.95833616810235" />
-      <entry key="W1" value="124.78452742323509" />
+      <entry key="MS100" value="1.7576247998891532E-33" />
+      <entry key="MS500" value="2.8118052298097964E-7" />
+      <entry key="S2" value="0.023027837807020318" />
+      <entry key="S5" value="0.22391326756947075" />
+      <entry key="S10" value="0.5219120693233733" />
+      <entry key="S30" value="1.1538296281543232" />
+      <entry key="S60" value="1.5551052265591683" />
+      <entry key="M2" value="1.9715314343596335" />
+      <entry key="M5" value="2.468366677895691" />
+      <entry key="M10" value="2.9715796834334727" />
+      <entry key="M15" value="3.649659895397762" />
+      <entry key="M30" value="6.03742423423341" />
+      <entry key="H1" value="10.746811239720875" />
+      <entry key="H2" value="19.60939767961328" />
+      <entry key="H4" value="35.27621145761498" />
+      <entry key="D1" value="99.73908235725128" />
+      <entry key="W1" value="131.36766748630853" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.8967092865208094E-7" />
-      <entry key="MS500" value="0.04879518759479043" />
-      <entry key="S2" value="0.9242787673739484" />
-      <entry key="S5" value="2.1242005380111317" />
-      <entry key="S10" value="2.891257972965671" />
-      <entry key="S30" value="3.5868108869633724" />
-      <entry key="S60" value="3.9957269405531872" />
-      <entry key="M2" value="6.852488955192644" />
-      <entry key="M5" value="26.951337392017553" />
-      <entry key="M10" value="58.08541509428783" />
-      <entry key="M15" value="80.76958567622164" />
-      <entry key="M30" value="128.70358403490704" />
-      <entry key="H1" value="203.58179942539712" />
-      <entry key="H2" value="332.1246207440838" />
-      <entry key="H4" value="575.9100848055439" />
-      <entry key="D1" value="1800.051512245392" />
-      <entry key="W1" value="2459.185930300352" />
+      <entry key="MS100" value="2.6859356838787502E-8" />
+      <entry key="MS500" value="0.030606884299834006" />
+      <entry key="S2" value="0.419201254271208" />
+      <entry key="S5" value="0.8097599279979412" />
+      <entry key="S10" value="1.416973179790131" />
+      <entry key="S30" value="3.4460494328437834" />
+      <entry key="S60" value="5.945325276050865" />
+      <entry key="M2" value="9.763816139999044" />
+      <entry key="M5" value="17.218310954099078" />
+      <entry key="M10" value="29.30001953210148" />
+      <entry key="M15" value="46.89531336205057" />
+      <entry key="M30" value="106.59011879062524" />
+      <entry key="H1" value="206.62571773978954" />
+      <entry key="H2" value="359.5900281025968" />
+      <entry key="H4" value="620.1246454554029" />
+      <entry key="D1" value="1887.4151274242965" />
+      <entry key="W1" value="2580.8978948465938" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -91,52 +91,52 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.bundles_purchase.executor": "Run",
-    "Python.calculator.executor": "Run",
-    "Python.cinema_ticket_booking.executor": "Run",
-    "Python.count_down.executor": "Run",
-    "Python.count_vowel.executor": "Run",
-    "Python.even_number.executor": "Run",
-    "Python.factorial.executor": "Run",
-    "Python.fruits.executor": "Run",
-    "Python.grocery_store.executor": "Run",
-    "Python.letter_counter.executor": "Run",
-    "Python.looping_text.executor": "Run",
-    "Python.madlibs.executor": "Run",
-    "Python.main.executor": "Run",
-    "Python.menu_program.executor": "Run",
-    "Python.multi.executor": "Run",
-    "Python.multiplication_table.executor": "Run",
-    "Python.num_pad.executor": "Run",
-    "Python.number_classification.executor": "Run",
-    "Python.number_validation.executor": "Run",
-    "Python.password_guesser.executor": "Run",
-    "Python.quiz_game.executor": "Run",
-    "Python.restaurant_order.executor": "Run",
-    "Python.running_total.executor": "Run",
-    "Python.shopping_cart.executor": "Run",
-    "Python.student_marks.executor": "Run",
-    "Python.sum1_10.executor": "Run",
-    "Python.tempurature_converter.executor": "Run",
-    "Python.variables.executor": "Run",
-    "Python.weight_converter.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "main",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.bundles_purchase.executor&quot;: &quot;Run&quot;,
+    &quot;Python.calculator.executor&quot;: &quot;Run&quot;,
+    &quot;Python.cinema_ticket_booking.executor&quot;: &quot;Run&quot;,
+    &quot;Python.count_down.executor&quot;: &quot;Run&quot;,
+    &quot;Python.count_vowel.executor&quot;: &quot;Run&quot;,
+    &quot;Python.even_number.executor&quot;: &quot;Run&quot;,
+    &quot;Python.factorial.executor&quot;: &quot;Run&quot;,
+    &quot;Python.fruits.executor&quot;: &quot;Run&quot;,
+    &quot;Python.grocery_store.executor&quot;: &quot;Run&quot;,
+    &quot;Python.letter_counter.executor&quot;: &quot;Run&quot;,
+    &quot;Python.looping_text.executor&quot;: &quot;Run&quot;,
+    &quot;Python.madlibs.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;Python.menu_program.executor&quot;: &quot;Run&quot;,
+    &quot;Python.multi.executor&quot;: &quot;Run&quot;,
+    &quot;Python.multiplication_table.executor&quot;: &quot;Run&quot;,
+    &quot;Python.num_pad.executor&quot;: &quot;Run&quot;,
+    &quot;Python.number_classification.executor&quot;: &quot;Run&quot;,
+    &quot;Python.number_validation.executor&quot;: &quot;Run&quot;,
+    &quot;Python.password_guesser.executor&quot;: &quot;Run&quot;,
+    &quot;Python.quiz_game.executor&quot;: &quot;Run&quot;,
+    &quot;Python.restaurant_order.executor&quot;: &quot;Run&quot;,
+    &quot;Python.running_total.executor&quot;: &quot;Run&quot;,
+    &quot;Python.shopping_cart.executor&quot;: &quot;Run&quot;,
+    &quot;Python.student_marks.executor&quot;: &quot;Run&quot;,
+    &quot;Python.sum1_10.executor&quot;: &quot;Run&quot;,
+    &quot;Python.tempurature_converter.executor&quot;: &quot;Run&quot;,
+    &quot;Python.variables.executor&quot;: &quot;Run&quot;,
+    &quot;Python.weight_converter.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/week_01/variables" />
@@ -160,6 +160,8 @@
       <workItem from="1798523575365" duration="29550000" />
       <workItem from="1798609995211" duration="33887000" />
       <workItem from="1798696407214" duration="2744000" />
+      <workItem from="1798787820665" duration="2271000" />
+      <workItem from="1798803639697" duration="2934000" />
     </task>
     <servers />
   </component>
